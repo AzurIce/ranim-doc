@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["upload_botanical_lights"],"struct":["BotanicalLightGpu","BotanicalLightingPlugin","RenderBotanicalLights"],"type":["LightUniformData"]};

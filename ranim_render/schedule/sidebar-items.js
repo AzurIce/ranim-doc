@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["RenderSchedule","ViewPhase"],"fn":["begin_frame","clear","finalize_target","finish_frame","install_schedules","render_update","submit","view_driver"],"struct":["FrameEncoder","FrameTarget","OutputTarget","PostProcessWrite","RenderContext","RenderDimensions","RenderGraph","RenderProfiler","RenderUpdate","ScratchColor","ViewFinalize"]};

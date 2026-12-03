@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["build_foliage_cluster","build_sunlit_backdrop","leaf_palette","rgba"],"struct":["MeshBuilder","Rng"]};

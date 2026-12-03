@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["DEPTH_ORDER_SPAN"],"struct":["LightingBindings","ViewportBindGroup","ViewportGpuPacket","ViewportUniform"]};
