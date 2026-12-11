@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["ShaderError"],"fn":["canonicalize_module_path","parse_absolute_module_path"],"struct":["ShaderRegistry"]};

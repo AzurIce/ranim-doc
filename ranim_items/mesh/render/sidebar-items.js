@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["install","register_shaders"],"mod":["buffer","pipeline"],"struct":["RenderMeshItem"]};

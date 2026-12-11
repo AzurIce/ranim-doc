@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["frosted_wire_glass","smoothstep"],"mod":["foliage","render"],"struct":["ScenesPlugin"]};

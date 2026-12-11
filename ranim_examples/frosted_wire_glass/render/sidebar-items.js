@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"mod":["glass","lighting","vignette"],"struct":["BotanicalLights","FrostedWireGlass","FrostedWireGlassRenderPlugin"]};
