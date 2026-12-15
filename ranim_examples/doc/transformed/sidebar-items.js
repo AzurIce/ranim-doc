@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["outer_vs_inner","pose_vs_morph"],"struct":["ScenesPlugin"]};
