@@ -1,0 +1,2 @@
+window.ALL_CRATES = [{"c":"examples_inspector"},{"c":"ranim"},{"c":"ranim_anims"},{"c":"ranim_core"},{"c":"ranim_examples"},{"c":"ranim_items"},{"c":"ranim_macros"},{"c":"ranim_render"},{"c":"ranim_render_plugin_example"},{"c":"ranim_typst"}];
+//{"start":21,"fragment_lengths":[26,14,20,19,23,20,21,21,36,20]}

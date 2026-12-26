@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"macro":[["impl_vitem_from_shape",1]],"mod":["anchor","arc","circle","ellipse","elliptic_arc","line","parallelogram","polygon"],"struct":["Arc","ArcBetweenPoints","Circle","Ellipse","EllipticArc","Line","Parallelogram","Polygon","Rectangle","RegularPolygon","Square"]};

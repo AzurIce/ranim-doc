@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["resize_smallvec_preserving_order"],"mod":["point","rgba","vpoint","width"],"struct":["PointVec"],"trait":["Component","VecResizeTrait"]};

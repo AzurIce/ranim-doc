@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["DEFAULT_STROKE_WIDTH"],"enum":["DashCap","FillRule"],"fn":["lerp_optional_stroke_dash"],"struct":["StrokeDash","VStyle","VStyled"],"trait":["VStyledExt"],"type":["VItem"]};

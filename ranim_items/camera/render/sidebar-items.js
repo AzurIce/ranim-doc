@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["build_viewport_uniform","effective_camera","prepare_camera","single_camera"],"struct":["CameraFramePlugin"]};

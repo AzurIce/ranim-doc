@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["ExtractPhase"],"fn":["ensure_frame_entities_plugin","extract_component","sync_frame_entities"],"struct":["ExtractPlugin","ExtractedColumnState","FrameEntities","FrameEntitiesPlugin"],"trait":["ExtractComponent"]};

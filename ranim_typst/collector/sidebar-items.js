@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["center_paths_and_runs","collect","opaque_white","point","quad_bezier_aabb_2d","transform_points","transform_scale","transform_to_affine2"],"struct":["PageCollector"]};

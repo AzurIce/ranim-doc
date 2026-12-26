@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["pure_vs_iterative"],"struct":["PendulumState","ScenesPlugin"]};

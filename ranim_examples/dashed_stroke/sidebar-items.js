@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["build_chevron","build_high_curvature_wave","build_hollow_frame","build_star","dashed_perspective_3d","dashed_stroke","dashed_world_vs_pixels","make_line"],"struct":["ScenesPlugin"]};

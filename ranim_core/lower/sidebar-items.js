@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["FNV_OFFSET_BASIS","FNV_PRIME","NESTED_ID_MASK"],"macro":[["impl_lower_for_tuple",1],["impl_lower_leaf",1]],"struct":["Fnv64Hasher","LowerContext","WorldTransform"],"trait":["Lower","LowerScope","ScopeEntry"]};

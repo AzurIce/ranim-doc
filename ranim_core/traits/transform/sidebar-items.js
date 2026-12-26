@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"mod":["group","rotate","scale","shift"],"trait":["ApplyTransform"]};

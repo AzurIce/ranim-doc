@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["DEFAULT_PT_TO_WORLD","DEFAULT_TYPST_TEXT_PT"],"fn":["align_block","align_keyed_vitems","align_vitems","compile_vitems","compile_vitems_with_options","escape_typst_string","lcs_matches","page_to_vitems","path_to_vitem","resize_items"],"struct":["TypstItem"]};

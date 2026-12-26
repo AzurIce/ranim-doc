@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["EPS_SQ"],"fn":["any_perpendicular","compose_billboard_transform","resolve_billboards"],"struct":["BillboardPlugin","CameraBasis","RenderBillboard"]};

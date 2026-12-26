@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["StrokeWidthUnit"],"mod":["geometry","render","svg","text","typst","vpath","vstyle"],"struct":["VItemPlugin"]};

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["ColumnEntryMetadata","EvaluatedFrame","FrameEntity","LeafEmitter","TypedColumn"],"trait":["ErasedColumn"],"type":["FrameItemId"]};

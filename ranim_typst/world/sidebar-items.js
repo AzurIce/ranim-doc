@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["default_fonts","shared_library"],"struct":["FontRegistry","FontRegistryInner","SingleSourceWorld","VirtualFile"]};

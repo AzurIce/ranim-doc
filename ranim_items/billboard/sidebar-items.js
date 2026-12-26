@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["BillboardMode"],"mod":["render"],"struct":["Billboard","BillboardState","ResetWorldTransform"],"trait":["BillboardExt"]};

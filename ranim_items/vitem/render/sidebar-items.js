@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["install","quad_bezier_arc_len_2d","register_shaders","vitem_normal_from_points","vitem_plane_from_points"],"mod":["buffer","pipeline"],"struct":["RenderVPath","RenderVStyle"]};

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["ITEM_FLAG_DASH_CAP_SHIFT","ITEM_FLAG_FILL_RULE_EVEN_ODD","ITEM_FLAG_STROKE_DASHED","ITEM_FLAG_STROKE_WIDTH_PIXELS","ITEM_FLAG_ZERO_AREA"],"fn":["bg_entry","bgl_entry"],"struct":["ItemInfo","PlaneData","VItemsBuffer","VitemTransform"]};

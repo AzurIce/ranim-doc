@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["angle_between","colorscale_lookup","compute_smooth_normals","generate_grid_indices"],"mod":["gltf","mesh_data","mstyle","render","sphere","surface"],"struct":["MeshItemPlugin","Sphere","Surface"]};

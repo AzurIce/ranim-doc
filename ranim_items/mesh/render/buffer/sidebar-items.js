@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MESH_FLAG_FLAT_SHADING"],"fn":["bg_entry","bgl_storage_entry"],"struct":["MeshItemsBuffer","MeshMeta","MeshTransform"]};

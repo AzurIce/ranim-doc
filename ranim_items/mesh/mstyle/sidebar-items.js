@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["MStyle","MStyled"],"trait":["MStyledExt"],"type":["MeshItem"]};

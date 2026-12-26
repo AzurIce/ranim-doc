@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["DEFAULT_MAX_GLYPH_ENTRIES"],"enum":["CachedGlyphOutline"],"fn":["extract_normalized_glyph"],"struct":["GlyphCacheStats","GlyphOutlineCache","NormalizedGlyphBuilder"]};
